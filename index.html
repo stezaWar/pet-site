@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ЛапаДом — поиск домашних животных</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>🐾 ЛапаДом</h1>
+<p class="sub">Найдите питомца, которому нужен дом. Выберите животное и оставьте заявку.</p>
+<div class="tools">
+<input id="q" type="search" placeholder="Поиск по кличке или породе" aria-label="Поиск">
+<div id="chips" role="group" aria-label="Вид животного"></div>
+<button id="favbtn" class="chip" aria-pressed="false"></button>
+</div>
+</header>
+<main>
+<div id="list" class="grid"></div>
+<p id="none" class="empty" hidden>Ничего не найдено. Измените поиск или фильтр.</p>
+</main>
+<footer>Учебный MVP. Заявки не отправляются на сервер.</footer>
+
+<div id="ov" role="dialog" aria-modal="true" aria-labelledby="mt">
+<div class="modal">
+<div id="view"></div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
